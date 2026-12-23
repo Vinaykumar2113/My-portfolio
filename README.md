@@ -1,6 +1,6 @@
 # S. Vinay Kumar - Personal Portfolio
 
-A stunning, fully responsive personal portfolio website featuring a dynamic gradient cursor effect, glassmorphism design, and smooth animations.
+My personal portfolio website. Live at https://vinaykumar2113.github.io/My-portfolio/
 
 ## 🚀 Features
 
@@ -96,9 +96,9 @@ Modify animation speeds and effects in `style.css` and `script.js`.
 
 ## 📞 Contact Information
 
-- **Phone**: +91 8260121868
+- **Phone**: +91 88700 26258
 - **Email**: sk7338@srmist.edu.in
-- **LinkedIn**: [www.linkedin.com/in/svinay-kumar-ab0623276](https://www.linkedin.com/in/svinay-kumar-ab0623276)
+- **LinkedIn**: [linkedin.com/in/s-vinay-kumar-v2133](https://www.linkedin.com/in/s-vinay-kumar-v2133)
 
 ---
 
